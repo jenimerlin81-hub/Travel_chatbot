@@ -1,0 +1,90 @@
+{
+    "destinations": {
+        "Chennai": {
+            "places": [
+                "Marina Beach",
+                "Kapaleeshwarar Temple",
+                "Fort St. George",
+                "Government Museum"
+            ],
+            "food": [
+                "Idli",
+                "Dosa",
+                "Pongal",
+                "Filter Coffee"
+            ],
+            "transport": [
+                "Metro",
+                "Local trains",
+                "Buses",
+                "Taxis"
+            ]
+        },
+
+        "Tamil Nadu": {
+            "places": [
+                "Ooty",
+                "Kodaikanal",
+                "Madurai",
+                "Rameswaram",
+                "Mahabalipuram",
+                "Kanyakumari",
+                "Thanjavur",
+                "Chennai"
+            ],
+            "food": [
+                "Idli",
+                "Dosa",
+                "Pongal",
+                "Sambar",
+                "Chettinad Cuisine"
+            ],
+            "transport": [
+                "Buses",
+                "Trains",
+                "Taxis",
+                "Flights"
+            ]
+        },
+
+        "Goa": {
+            "places": [
+                "Baga Beach",
+                "Calangute Beach",
+                "Fort Aguada",
+                "Dudhsagar Falls"
+            ],
+            "food": [
+                "Goan Fish Curry",
+                "Pav Bhaji",
+                "Bebinca"
+            ],
+            "transport": [
+                "Buses",
+                "Taxis",
+                "Rental vehicles"
+            ]
+        },
+
+        "Kerala": {
+            "places": [
+                "Munnar",
+                "Alappuzha",
+                "Wayanad",
+                "Kochi"
+            ],
+            "food": [
+                "Appam",
+                "Puttu",
+                "Kerala Sadya",
+                "Idiyappam"
+            ],
+            "transport": [
+                "Buses",
+                "Trains",
+                "Taxis",
+                "Boats"
+            ]
+        }
+    }
+}
